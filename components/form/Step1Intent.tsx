@@ -6,7 +6,7 @@ type Props = {
 
 export default function Step1Intent({ onSelect }: Props) {
   const options = [
-    { label: "Buy a Home", value: "purchase" },
+    { label: "Purchase a Home", value: "purchase" },
     { label: "Refinance My Mortgage", value: "refi" },
     { label: "Access Cash From My Home", value: "heloc" },
   ];
